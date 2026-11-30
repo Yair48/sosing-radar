@@ -1,40 +1,40 @@
 {
-  "corrida_utc": "2026-11-29T18:47:35+00:00",
+  "corrida_utc": "2026-11-30T23:30:27+00:00",
   "disparo": "schedule",
   "estado": "OK",
   "promovido": true,
   "sin_cambios": false,
-  "ultimo_valido_utc": "2026-11-29T18:47:35+00:00",
+  "ultimo_valido_utc": "2026-11-30T23:30:27+00:00",
   "dias": 10,
   "reproceso": false,
-  "ventana_desde": "2026-11-19",
+  "ventana_desde": "2026-11-20",
   "ventana_hasta": null,
   "columnas": 60,
   "campos_faltantes": [],
-  "filas_crudas": 693,
+  "filas_crudas": 664,
   "paginas": 1,
-  "registros": 693,
-  "control": 3365,
+  "registros": 664,
+  "control": 3087,
   "paginacion_completa": true,
-  "sha256": "09e44d47a81dd898",
-  "rows_updated_at": "2026-11-28T20:38:40+00:00",
+  "sha256": "c1ba0979ad1f615e",
+  "rows_updated_at": "2026-11-30T06:57:03+00:00",
   "view_last_modified": "2026-11-15T07:05:40+00:00",
   "firma_esquema": "a18368f1bf6cf002d8718fd1b9917baa817405a83b6915ed6e7678aa610228f9",
   "error": null,
   "peticiones": 3,
   "reintentos": 0,
   "tiempos": {
-    "metadatos_s": 0.42,
-    "control_s": 6.42,
-    "descarga_s": 1.27,
-    "total_s": 8.12
+    "metadatos_s": 1.53,
+    "control_s": 2.9,
+    "descarga_s": 6.68,
+    "total_s": 11.13
   },
   "controles": [
     {
       "nombre": "ejecucion_tardia",
       "resultado": "NOTA",
-      "detalle": "corrió 8.3 h después del turno de 2026-11-29 10:30 UTC (umbral 8 h)",
-      "retraso_h": 8.29
+      "detalle": "corrió 13.0 h después del turno de 2026-11-30 10:30 UTC (umbral 8 h)",
+      "retraso_h": 13.01
     },
     {
       "nombre": "conexion",
@@ -49,13 +49,13 @@
     {
       "nombre": "consulta_control",
       "resultado": "OK",
-      "detalle": "3365 procesos en la ventana sin términos",
-      "control": 3365
+      "detalle": "3087 procesos en la ventana sin términos",
+      "control": 3087
     },
     {
       "nombre": "frescura",
       "resultado": "OK",
-      "detalle": "filas actualizadas 2026-11-28 20:38 UTC; 0 día(s) hábil(es) de antigüedad",
+      "detalle": "filas actualizadas 2026-11-30 06:57 UTC; 0 día(s) hábil(es) de antigüedad",
       "dias_habiles": 0
     },
     {
@@ -71,10 +71,10 @@
     {
       "nombre": "volumen",
       "resultado": "OK",
-      "detalle": "693 registros; mediana 571.5, MAD 43.5, M=+1.88 (n=28)",
-      "m": 1.88,
-      "mediana": 571.5,
-      "mad": 43.5,
+      "detalle": "664 registros; mediana 572.5, MAD 44.5, M=+1.39 (n=28)",
+      "m": 1.39,
+      "mediana": 572.5,
+      "mad": 44.5,
       "n_base": 28
     }
   ]
