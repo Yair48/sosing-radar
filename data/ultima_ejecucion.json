@@ -1,5 +1,5 @@
 {
-  "corrida_utc": "2026-12-14T02:04:08+00:00",
+  "corrida_utc": "2026-12-15T07:50:20+00:00",
   "disparo": "schedule",
   "estado": "FALLIDA",
   "promovido": false,
@@ -7,34 +7,34 @@
   "ultimo_valido_utc": "2026-12-13T02:08:45+00:00",
   "dias": 10,
   "reproceso": false,
-  "ventana_desde": "2026-12-04",
+  "ventana_desde": "2026-12-05",
   "ventana_hasta": null,
   "columnas": 60,
   "campos_faltantes": [],
-  "filas_crudas": 73,
+  "filas_crudas": 51,
   "paginas": 1,
-  "registros": 73,
-  "control": 431,
+  "registros": 51,
+  "control": 277,
   "paginacion_completa": true,
-  "sha256": "e239be4db300bbbf",
-  "rows_updated_at": "2026-12-13T13:50:34+00:00",
+  "sha256": "f0d9503d2b901988",
+  "rows_updated_at": "2026-12-14T16:25:02+00:00",
   "view_last_modified": "2026-11-15T07:05:40+00:00",
   "firma_esquema": "a18368f1bf6cf002d8718fd1b9917baa817405a83b6915ed6e7678aa610228f9",
   "error": null,
   "peticiones": 3,
   "reintentos": 0,
   "tiempos": {
-    "metadatos_s": 1.11,
-    "control_s": 0.46,
-    "descarga_s": 0.65,
-    "total_s": 2.22
+    "metadatos_s": 0.56,
+    "control_s": 0.69,
+    "descarga_s": 0.94,
+    "total_s": 2.19
   },
   "controles": [
     {
       "nombre": "ejecucion_tardia",
       "resultado": "NOTA",
-      "detalle": "corrió 15.6 h después del turno de 2026-12-13 10:30 UTC (umbral 8 h)",
-      "retraso_h": 15.57
+      "detalle": "corrió 21.3 h después del turno de 2026-12-14 10:30 UTC (umbral 8 h)",
+      "retraso_h": 21.34
     },
     {
       "nombre": "conexion",
@@ -49,14 +49,14 @@
     {
       "nombre": "consulta_control",
       "resultado": "OK",
-      "detalle": "431 procesos en la ventana sin términos",
-      "control": 431
+      "detalle": "277 procesos en la ventana sin términos",
+      "control": 277
     },
     {
       "nombre": "frescura",
       "resultado": "OK",
-      "detalle": "filas actualizadas 2026-12-13 13:50 UTC; 0 día(s) hábil(es) de antigüedad",
-      "dias_habiles": 0
+      "detalle": "filas actualizadas 2026-12-14 16:25 UTC; 1 día(s) hábil(es) de antigüedad",
+      "dias_habiles": 1
     },
     {
       "nombre": "esquema",
@@ -71,8 +71,8 @@
     {
       "nombre": "volumen",
       "resultado": "FALLIDA",
-      "detalle": "colapso de volumen: 73 registros; mediana 593.5, MAD 72.5, M=-4.84 (n=28); < 25 % de la mediana",
-      "m": -4.84,
+      "detalle": "colapso de volumen: 51 registros; mediana 593.5, MAD 72.5, M=-5.05 (n=28); < 25 % de la mediana",
+      "m": -5.05,
       "mediana": 593.5,
       "mad": 72.5,
       "n_base": 28
