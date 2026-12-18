@@ -1,22 +1,22 @@
 {
-  "corrida_utc": "2026-12-13T02:08:45+00:00",
-  "ventana_desde": "2026-12-03",
+  "corrida_utc": "2026-12-18T16:24:36+00:00",
+  "ventana_desde": "2026-12-08",
   "dias": 10,
-  "registros": 180,
-  "sha256": "011e65bc96d3ff3f",
+  "registros": 506,
+  "sha256": "c902ae5d0b096167",
   "fuente": "https://www.datos.gov.co/resource/p6dx-8zbt.json",
-  "estado": "DEGRADADA",
-  "ultimo_valido_utc": "2026-12-13T02:08:45+00:00",
+  "estado": "OK",
+  "ultimo_valido_utc": "2026-12-18T16:24:36+00:00",
   "ventana_hasta": null,
   "sin_cambios": false,
   "controles": {
-    "ejecucion_tardia": "NOTA",
+    "ejecucion_tardia": "OK",
     "conexion": "OK",
     "paginacion": "OK",
     "consulta_control": "OK",
     "frescura": "OK",
     "esquema": "OK",
     "republicacion": "OK",
-    "volumen": "DEGRADADA"
+    "volumen": "OK"
   }
 }
