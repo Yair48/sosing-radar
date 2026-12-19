@@ -1,22 +1,22 @@
 {
-  "corrida_utc": "2026-12-18T16:24:36+00:00",
+  "corrida_utc": "2026-12-19T15:31:48+00:00",
   "disparo": "schedule",
   "estado": "OK",
   "promovido": true,
   "sin_cambios": false,
-  "ultimo_valido_utc": "2026-12-18T16:24:36+00:00",
+  "ultimo_valido_utc": "2026-12-19T15:31:48+00:00",
   "dias": 10,
   "reproceso": false,
-  "ventana_desde": "2026-12-08",
+  "ventana_desde": "2026-12-09",
   "ventana_hasta": null,
   "columnas": 60,
   "campos_faltantes": [],
-  "filas_crudas": 506,
+  "filas_crudas": 503,
   "paginas": 1,
-  "registros": 506,
-  "control": 2212,
+  "registros": 503,
+  "control": 2200,
   "paginacion_completa": true,
-  "sha256": "c902ae5d0b096167",
+  "sha256": "fdd63cb43e7dacd6",
   "rows_updated_at": "2026-12-18T09:58:29+00:00",
   "view_last_modified": "2026-11-15T07:05:40+00:00",
   "firma_esquema": "a18368f1bf6cf002d8718fd1b9917baa817405a83b6915ed6e7678aa610228f9",
@@ -24,17 +24,17 @@
   "peticiones": 3,
   "reintentos": 0,
   "tiempos": {
-    "metadatos_s": 0.44,
-    "control_s": 1.03,
-    "descarga_s": 2.36,
-    "total_s": 3.85
+    "metadatos_s": 0.46,
+    "control_s": 0.53,
+    "descarga_s": 1.3,
+    "total_s": 2.3
   },
   "controles": [
     {
       "nombre": "ejecucion_tardia",
       "resultado": "OK",
-      "detalle": "retraso 5.9 h",
-      "retraso_h": 5.91
+      "detalle": "retraso 5.0 h",
+      "retraso_h": 5.03
     },
     {
       "nombre": "conexion",
@@ -49,8 +49,8 @@
     {
       "nombre": "consulta_control",
       "resultado": "OK",
-      "detalle": "2212 procesos en la ventana sin términos",
-      "control": 2212
+      "detalle": "2200 procesos en la ventana sin términos",
+      "control": 2200
     },
     {
       "nombre": "frescura",
@@ -71,10 +71,10 @@
     {
       "nombre": "volumen",
       "resultado": "OK",
-      "detalle": "506 registros; mediana 593.5, MAD 72.5, M=-0.81 (n=28)",
-      "m": -0.81,
+      "detalle": "503 registros; mediana 593.5, MAD 76.5, M=-0.80 (n=28)",
+      "m": -0.8,
       "mediana": 593.5,
-      "mad": 72.5,
+      "mad": 76.5,
       "n_base": 28
     }
   ]
