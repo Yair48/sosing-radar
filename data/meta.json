@@ -1,12 +1,12 @@
 {
-  "corrida_utc": "2026-12-22T17:37:38+00:00",
-  "ventana_desde": "2026-12-12",
+  "corrida_utc": "2026-12-23T17:28:34+00:00",
+  "ventana_desde": "2026-12-13",
   "dias": 10,
-  "registros": 348,
-  "sha256": "f5398d590b97a740",
+  "registros": 346,
+  "sha256": "16fd534e0c43c16b",
   "fuente": "https://www.datos.gov.co/resource/p6dx-8zbt.json",
   "estado": "OK",
-  "ultimo_valido_utc": "2026-12-22T17:37:38+00:00",
+  "ultimo_valido_utc": "2026-12-23T17:28:34+00:00",
   "ventana_hasta": null,
   "sin_cambios": false,
   "controles": {

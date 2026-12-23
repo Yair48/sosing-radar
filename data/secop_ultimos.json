@@ -7264,47 +7264,5 @@
   "urlproceso": {
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11362604"
   }
- },
- {
-  "id_del_proceso": "CO1.REQ.11508596",
-  "referencia_del_proceso": "SAMC-009-2026",
-  "entidad": "MUNICIPIO DE MARQUETALIA",
-  "departamento_entidad": "Caldas",
-  "ciudad_entidad": "Marquetalia",
-  "ordenentidad": "Territorial",
-  "nombre_del_procedimiento": "CONSTRUCCIÓN DE OBRAS DE REDUCCIÓN DEL RIESGO (OBRAS DE INGENIERÍA Y SOLUCIONES BASADAS EN LA NATURALEZA - SBN); EN SITIOS CRÍTICOS DEL MUNICIPIO DE MARQUETALIA EN EL MARCO DEL CONVENIO INTERADMINIST",
-  "descripci_n_del_procedimiento": "CONSTRUCCIÓN DE OBRAS DE REDUCCIÓN DEL RIESGO (OBRAS DE INGENIERÍA Y SOLUCIONES BASADAS EN LA NATURALEZA - SBN), EN SITIOS CRÍTICOS DEL MUNICIPIO DE MARQUETALIA EN EL MARCO DEL CONVENIO INTERADMINISTRATIVO 281-2026 SUSCRITO CON CORPOCALDAS",
-  "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
-  "estado_del_procedimiento": "Publicado",
-  "estado_de_apertura_del_proceso": "Abierto",
-  "precio_base": "359999370",
-  "fecha_de_publicacion_del": "2026-12-12T15:34:16.643",
-  "fecha_de_recepcion_de": "2027-01-08T08:00:00.000",
-  "codigo_principal_de_categoria": "V1.72152700",
-  "tipo_de_contrato": "Obra",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11361507"
-  }
- },
- {
-  "id_del_proceso": "CO1.REQ.11506887",
-  "referencia_del_proceso": "SAMC-018-2026",
-  "entidad": "ALCALDÍA LIBANO",
-  "departamento_entidad": "Tolima",
-  "ciudad_entidad": "Líbano",
-  "ordenentidad": "Territorial",
-  "nombre_del_procedimiento": "CONSTRUCCIÓN PUENTE VEHICULAR EN LA VEREDA SAN JUAN DEL MUNICIPIO DE LÍBANO TOLIMA",
-  "descripci_n_del_procedimiento": "CONSTRUCCIÓN PUENTE VEHICULAR EN LA VEREDA SAN JUAN DEL MUNICIPIO DE LÍBANO TOLIMA",
-  "modalidad_de_contratacion": "Selección Abreviada de Menor Cuantía",
-  "estado_del_procedimiento": "Publicado",
-  "estado_de_apertura_del_proceso": "Abierto",
-  "precio_base": "477433311",
-  "fecha_de_publicacion_del": "2026-12-12T12:36:03.632",
-  "fecha_de_recepcion_de": "2027-01-05T09:00:00.000",
-  "codigo_principal_de_categoria": "V1.72141000",
-  "tipo_de_contrato": "Obra",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11360949"
-  }
  }
 ]
