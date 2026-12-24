@@ -7243,26 +7243,5 @@
   "urlproceso": {
    "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11363227"
   }
- },
- {
-  "id_del_proceso": "CO1.REQ.11509426",
-  "referencia_del_proceso": "SASI 002  2026 (Presentación de oferta)",
-  "entidad": "INSTITUTO MUNICIPAL DE RECREACIÓN Y DEPORTES DE CHIA",
-  "departamento_entidad": "Cundinamarca",
-  "ciudad_entidad": "Chía",
-  "ordenentidad": "Territorial",
-  "nombre_del_procedimiento": "IMPLEMEMTACIÓN DEPORTIVA  (Presentación de oferta)",
-  "descripci_n_del_procedimiento": "SUMINISTRO DE DOTACIÓN DEPORTIVA INSTITUCIONAL, EQUIPAMIENTO BIOMÉDICO Y TECNOLÓGICO PARA LA EVALUACIÓN DEL RENDIMIENTO DEPORTIVO, INFRAESTRUCTURA REGLAMENTARIA PARA LA PRÁCTICA DE ESCALADA DE VELOCIDAD Y SISTEMAS DE SONIDO PROFESIONAL, INCLUIDOS LOS SERVICIOS DE CALIBRACIÓN, INSTALACIÓN Y PUESTA EN FUNCIONAMIENTO, DE CONFORMIDAD CON LAS ESPECIFICACIONES Y CONDICIONES TÉCNICAS ESTABLECIDAS EN LOS ESTUDIOS Y DOCUMENTOS PREVIOS",
-  "modalidad_de_contratacion": "Selección abreviada subasta inversa",
-  "estado_del_procedimiento": "Evaluación",
-  "estado_de_apertura_del_proceso": "Abierto",
-  "precio_base": "2653800919",
-  "fecha_de_publicacion_del": "2026-12-13T09:18:52.835",
-  "fecha_de_recepcion_de": "2026-12-16T10:00:00.000",
-  "codigo_principal_de_categoria": "V1.49201500",
-  "tipo_de_contrato": "Compraventa",
-  "urlproceso": {
-   "url": "https://community.secop.gov.co/Public/Tendering/OpportunityDetail/Index?noticeUID=CO1.NTC.11362604"
-  }
  }
 ]
