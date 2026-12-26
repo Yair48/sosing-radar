@@ -1,40 +1,40 @@
 {
-  "corrida_utc": "2026-12-25T17:17:54+00:00",
+  "corrida_utc": "2026-12-26T16:32:54+00:00",
   "disparo": "schedule",
   "estado": "OK",
   "promovido": true,
   "sin_cambios": false,
-  "ultimo_valido_utc": "2026-12-25T17:17:54+00:00",
+  "ultimo_valido_utc": "2026-12-26T16:32:54+00:00",
   "dias": 10,
   "reproceso": false,
-  "ventana_desde": "2026-12-15",
+  "ventana_desde": "2026-12-16",
   "ventana_hasta": null,
   "columnas": 60,
   "campos_faltantes": [],
-  "filas_crudas": 335,
+  "filas_crudas": 302,
   "paginas": 1,
-  "registros": 335,
-  "control": 1377,
+  "registros": 302,
+  "control": 1235,
   "paginacion_completa": true,
-  "sha256": "a92580865929876c",
-  "rows_updated_at": "2026-12-25T09:34:25+00:00",
+  "sha256": "df64a1dbcd425966",
+  "rows_updated_at": "2026-12-26T11:57:36+00:00",
   "view_last_modified": "2026-11-15T07:05:40+00:00",
   "firma_esquema": "a18368f1bf6cf002d8718fd1b9917baa817405a83b6915ed6e7678aa610228f9",
   "error": null,
   "peticiones": 3,
   "reintentos": 0,
   "tiempos": {
-    "metadatos_s": 0.47,
-    "control_s": 0.82,
-    "descarga_s": 1.48,
-    "total_s": 2.77
+    "metadatos_s": 0.53,
+    "control_s": 0.56,
+    "descarga_s": 1.23,
+    "total_s": 2.33
   },
   "controles": [
     {
       "nombre": "ejecucion_tardia",
       "resultado": "OK",
-      "detalle": "retraso 6.8 h",
-      "retraso_h": 6.8
+      "detalle": "retraso 6.0 h",
+      "retraso_h": 6.05
     },
     {
       "nombre": "conexion",
@@ -49,13 +49,13 @@
     {
       "nombre": "consulta_control",
       "resultado": "OK",
-      "detalle": "1377 procesos en la ventana sin términos",
-      "control": 1377
+      "detalle": "1235 procesos en la ventana sin términos",
+      "control": 1235
     },
     {
       "nombre": "frescura",
       "resultado": "OK",
-      "detalle": "filas actualizadas 2026-12-25 09:34 UTC; 0 día(s) hábil(es) de antigüedad",
+      "detalle": "filas actualizadas 2026-12-26 11:57 UTC; 0 día(s) hábil(es) de antigüedad",
       "dias_habiles": 0
     },
     {
@@ -71,10 +71,10 @@
     {
       "nombre": "volumen",
       "resultado": "OK",
-      "detalle": "335 registros; mediana 530, MAD 138, M=-0.95 (n=28)",
-      "m": -0.95,
-      "mediana": 530.0,
-      "mad": 138.0,
+      "detalle": "302 registros; mediana 516.5, MAD 145, M=-1.00 (n=28)",
+      "m": -1.0,
+      "mediana": 516.5,
+      "mad": 145.0,
       "n_base": 28
     }
   ]
