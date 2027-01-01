@@ -1,40 +1,40 @@
 {
-  "corrida_utc": "2026-12-31T17:59:21+00:00",
+  "corrida_utc": "2027-01-01T18:22:38+00:00",
   "disparo": "schedule",
-  "estado": "OK",
-  "promovido": true,
-  "sin_cambios": true,
+  "estado": "FALLIDA",
+  "promovido": false,
+  "sin_cambios": false,
   "ultimo_valido_utc": "2026-12-31T17:59:21+00:00",
   "dias": 10,
   "reproceso": false,
-  "ventana_desde": "2026-12-21",
+  "ventana_desde": "2026-12-22",
   "ventana_hasta": null,
   "columnas": 60,
   "campos_faltantes": [],
-  "filas_crudas": 155,
+  "filas_crudas": 82,
   "paginas": 1,
-  "registros": 155,
-  "control": 656,
+  "registros": 82,
+  "control": 337,
   "paginacion_completa": true,
-  "sha256": "3ae950429b0ee290",
-  "rows_updated_at": "2026-12-31T14:44:15+00:00",
+  "sha256": "b89da3a2a2d5f223",
+  "rows_updated_at": "2027-01-01T12:50:05+00:00",
   "view_last_modified": "2026-11-15T07:05:40+00:00",
   "firma_esquema": "a18368f1bf6cf002d8718fd1b9917baa817405a83b6915ed6e7678aa610228f9",
   "error": null,
   "peticiones": 3,
   "reintentos": 0,
   "tiempos": {
-    "metadatos_s": 0.4,
-    "control_s": 0.28,
-    "descarga_s": 2.1,
-    "total_s": 2.87
+    "metadatos_s": 0.27,
+    "control_s": 0.22,
+    "descarga_s": 0.31,
+    "total_s": 0.8
   },
   "controles": [
     {
       "nombre": "ejecucion_tardia",
       "resultado": "OK",
-      "detalle": "retraso 7.5 h",
-      "retraso_h": 7.49
+      "detalle": "retraso 7.9 h",
+      "retraso_h": 7.88
     },
     {
       "nombre": "conexion",
@@ -49,13 +49,13 @@
     {
       "nombre": "consulta_control",
       "resultado": "OK",
-      "detalle": "656 procesos en la ventana sin términos",
-      "control": 656
+      "detalle": "337 procesos en la ventana sin términos",
+      "control": 337
     },
     {
       "nombre": "frescura",
       "resultado": "OK",
-      "detalle": "filas actualizadas 2026-12-31 14:44 UTC; 0 día(s) hábil(es) de antigüedad",
+      "detalle": "filas actualizadas 2027-01-01 12:50 UTC; 0 día(s) hábil(es) de antigüedad",
       "dias_habiles": 0
     },
     {
@@ -70,11 +70,11 @@
     },
     {
       "nombre": "volumen",
-      "resultado": "OK",
-      "detalle": "155 registros; mediana 385, MAD 123.5, M=-1.26 (n=28)",
-      "m": -1.26,
-      "mediana": 385.0,
-      "mad": 123.5,
+      "resultado": "FALLIDA",
+      "detalle": "colapso de volumen: 82 registros; mediana 366, MAD 138.5, M=-1.38 (n=28); < 25 % de la mediana",
+      "m": -1.38,
+      "mediana": 366.0,
+      "mad": 138.5,
       "n_base": 28
     }
   ]
